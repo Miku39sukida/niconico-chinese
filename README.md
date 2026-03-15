@@ -25,10 +25,10 @@
 
 ### 如何贡献
 
-1. Fork 本仓库
+1. Fork（复刻）本仓库
 2. 修改 `niconico翻译脚本（篡改猴）.js` 中的 `translations` 数组
 3. 运行 `sort_translations.py` 对词条进行排序
-4. 提交 Pull Request
+4. 提交 Pull Request（提交更改）
 
 ### 词条格式
 
@@ -66,6 +66,10 @@
 [/^(\d{4}[春夏秋冬])アニメ$/, "$1季动画"],  // 2024春アニメ → 2024春季动画
 [/^(音楽・サウンド)\s*\([0-9,]+\)$/, "$1"],  // 音楽・サウンド (360,375) → 音乐・音效 (360,375)
 ```
+
+## 相关推荐
+
+- [GitHub 中文化插件](https://github.com/maboloshi/github-chinese) - GitHub 界面汉化
 
 ## 作者
 
